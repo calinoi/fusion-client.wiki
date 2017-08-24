@@ -45,7 +45,16 @@ fc.add_job(template: template, data: data, proof: false)
 ```
 Response:
 ```ruby
-{"FulfillmentIDs" => ["12345"], "JobID" => "1061163959", "Message" => ""}
+{
+  "OutputInBytes":null,
+  "OutputURL":"https://fusionpro1450.cloudapp.net/download/GetCompositionFile?id=1503580336&type=Output",
+  "response":
+  {
+    "FulfillmentIDs":["12345"],
+    "JobID":"1061817135",
+    "Message":""
+  }
+}
 ```
 
 ### Create a proof
